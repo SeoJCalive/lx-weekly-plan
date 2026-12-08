@@ -8,6 +8,7 @@
 </p>
 
 <p align="center">
+  <img src="https://img.shields.io/badge/🏆_2026_미래내일_일경험_성과발표-우수상-b8860b?style=flat-square" alt="2026 미래내일 일경험 성과발표 우수상">
   <a href="https://lx.1e8doggy.com"><img src="https://img.shields.io/badge/서비스-lx.1e8doggy.com-007a68?style=flat-square" alt="서비스 바로가기"></a>
   <img src="https://img.shields.io/badge/Bun-1.4-000000?style=flat-square&logo=bun&logoColor=white" alt="Bun">
   <img src="https://img.shields.io/badge/React-19-149eca?style=flat-square&logo=react&logoColor=white" alt="React">
